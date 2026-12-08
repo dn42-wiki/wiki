@@ -51,9 +51,10 @@
   * [Show and Tell](/internal/ShowAndTell)
 
 * External Tools
-  * [Paste Board](https://paste.dn42.us)
   * [Git Repositories](https://git.dn42.dev)
   * [Registry](https://git.dn42.dev/dn42/registry)
+  * [Peerfinder](https://peerfinder.dn42.dev)
+  * [Paste Board](https://paste.dn42.us)
 
 --------------
 
