@@ -304,8 +304,9 @@ See <http://wiki.hamburg.ccc.de/ChaosVPN:Proxy>
 - gensokyo.dn42 runs asterisk based VOIP services.
     - WebRTC based soft-phone: [phone.gensokyo.dn42](https://phone.gensokyo.dn42), default caller ID: WebRTC Demo ({src ip}) <+042408039910>
     - PSTN to DN42 proxy gateway (+1 424 242 9915), default caller ID: Gensokyo Tele42 Proxy for {src num} <+042408038100>
-    - Web fax sender: [fax.gensokyo.dn42/tx/](https://fax.gensokyo.dn42/tx/)
-    - Web fax receiver: [fax.gensokyo.dn42/rx/](https://fax.gensokyo.dn42/rx/)
+    - Web fax sender: [fax-tx.gensokyo.dn42](https://fax-tx.gensokyo.dn42)
+    - Web fax receiver: [fax-rx.gensokyo.dn42](https://fax-rx.gensokyo.dn42)
+    - Telephony Bill Generator [telbill.gensokyo.dn42](https://telbill.gensokyo.dn42)
 - [yp.dn42](https://yp.dn42): YellowPage for telephony42. Editable if login with oauth.dn42 or iEdon Auth42.
     - PDF telephone directory book at [yp.dn42/books/](https://yp.dn42/books/)
 - [gabrielggr.dn42](http://gabrielggr.dn42) runs an echo test on +04222222.
