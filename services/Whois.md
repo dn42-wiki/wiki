@@ -65,6 +65,7 @@ Please consider joining these anycast adresses when you set up your server. Upda
 | moraxyc | whois.moraxyc.dn42 | 172.21.86.222 / fdea:a10b:3d3a::1 |
 | Bingxin | whois.baka.dn42 | 172.20.154.225 / fddf:3681:e80:225::1 |
 | HEADSCARF175 | whois.headscarf175.dn42 | 172.20.159.133 / fdfd:27b9:f174:43::1 |
+| sidereal | whois.sidereal.dn42 | 172.23.199.91 / fdc9:67ea:76a5::43 |
 
 **Down**
 
