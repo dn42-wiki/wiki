@@ -13,6 +13,7 @@ Please sort by AS number.
 | 64737 | ext: <https://lg.dn42.us> |
 | 4242420020 | dn42: <http://lg.not.dn42/> dual-stack <br> ext:<https://lg.iputils.de> dual-stack|
 | 4242420028 | ext: <https://lg.natlan.io/> |
+| 4242420104 | ext: <https://lg.dn42.nicolas.network> (reachable over IPv6 only) <br> dn42: <https://lg.as4242420104.dn42> <br> IPv4 & IPv6: BGP routes, BGP map, sessions, traceroute |
 | 4242420132 | dn42: <https://lg.fennec.dn42> |
 | 4242420150 | dn42 (multiple): <https://darkpoint.dn42> <br> ext (multiple): <https://dn42.darkpoint.xyz> |
 | 4242420214 | dn42: <https://lg.mashiro.dn42> <br> ext: <https://lg.origincode.me> |

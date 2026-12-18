@@ -9,6 +9,7 @@ This list includes only systems that offer instant peering (fully self-service, 
 ASN           | Network  | Autopeer URL |
 :------------:|:--------:|--------------|
 AS4242420028 | [NATLAN](https://natlan.io) | <https://peering.natlan.io> |
+AS4242420104 | [Nicolas Network](https://dn42.nicolas.network/) | Clearnet (IPv6 only) → <https://dn42.nicolas.network/autopeer.html> <br> DN42 → <https://as4242420104.dn42/autopeer.html> |
 AS4242420207 | [RoutedBits](https://dn42.routedbits.com) | <https://dn42.routedbits.com> |
 AS4242420253 | [moe233](https://blog.moe233.net/dn42/) | <https://blog.moe233.net/dn42/> |
 AS4242420263 | [FLIPFLAP-DN42](https://hcartiaux.github.io/dn42/) | <https://hcartiaux.github.io/dn42/> |

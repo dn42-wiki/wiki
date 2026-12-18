@@ -368,6 +368,7 @@ See also the [burble.dn42 website](https://dn42.burble.com/services/shell/) for 
 | <http://beanstalk.dn42/>       | Beanstalk (AS4242422992) website                  |
 | <https://hat.dn42/>            | HatsNet (AS4242422080) website                    |
 | <https://blog.hat.dn42/>       | Hat's Land (personal blog)                        |
+| <https://as4242420104.dn42/>   | Nicolas Network website (clearnet mirror)         |
 
 ## Pastebins
 
