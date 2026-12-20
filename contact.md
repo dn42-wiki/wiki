@@ -25,6 +25,7 @@ See [IRC](/services/IRC).
 
 * [sync with hackint IRC](https://matrix.to/#/#dn42:hackint.org)
 * [bilingual, Chinese&English, maintained by SESS-MNT](https://matrix.to/#/#dn424242:matrix.org)
+* [Matrix native group (English)](https://matrix.to/#/%23dn42%3Aoverdrivenetworks.com)
 
 ## Web
 
