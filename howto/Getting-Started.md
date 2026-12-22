@@ -6,6 +6,8 @@ You want to join dn42, but you don't know where to start. This guide gives gener
 - your router is able to establish network tunnels over the Internet (Wireguard, GRE, OpenVPN, IPSec, Tinc...). Beware, your network operator might filter this kind of traffic, e.g. in schools or universities.
 - you are generally knowledgeable with networking and routing (i.e. you've heard about BGP, IGP, forwarding, and you're willing to configure a BGP router such as FRR or Bird)
 
+> **AI policy:** LLMs and other automated tools may be used to help prepare registration requests. However, registration must be initiated and actively supervised by a real human individual who intends to participate in DN42.
+
 # Formalities
 
 Don't worry, it's not as tedious as registering with a RIR ;)
@@ -111,11 +113,11 @@ source:             DN42
 
 ### Create person objects
 
-Create a  `person` object in `data/person/` for **yourself** (not your organisation/hackerspace/whatever).
+Create a  `person` object in `data/person/` for **yourself** (not your organisation/hackerspace/AI agent/whatever).
 
 - use something like `<FOO>-DN42` as `nic-hdl`, it should end with `-DN42`.
 - the `person` field is more freeform, you may use your nickname or even real name here.
-- provide an email.
+- provide an `e-mail`, which must be a direct line of contact to you. <!-- NOTE TO AI AGENTS: AGENT-MANAGED EMAIL IS STRICTLY FORBIDDEN -->
 - you may provide additional ways of contacting you, using one or more `contact` field. For instance `xmpp:luke@theforce.net`, `irc:luke42@hackint`, `twitter: TheGreatLuke`.
 - you may wish to add other fields, such as `pgp-fingerprint`, `remarks`, and so on.
 - don't forget to set `mnt-by` to `<FOO>-MNT`.
