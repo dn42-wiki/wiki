@@ -77,6 +77,7 @@ DN42’s RPKI RTR service endpoints are hosted by multiple operators. By configu
 | rpki.nia.dn42            | 8082 | both          |
 | rpki.routedbits.dn42     | 8082 | both          |
 | rpki.dn42.yuyuko.com / rpki.yuyuko.dn42 | 4282 | both |
+| gabrielggr.dn42          | 323  | both          |
 
 #### FlapAlerted RPKI RTR Servers
 
