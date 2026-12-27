@@ -90,7 +90,7 @@ See [Looking Glasses](/services/Looking-Glasses).
 | [https://flap-dn42.baka.pub/](https://flap-dn42.baka.pub/)                                                                                         | AS4242423374 |                                   |
 | [flap.nia.dn42](https://flap.nia.dn42/), [flap42.strexp.net](https://flap42.strexp.net/)                                                           | AS4242421331 |                                   |
 | [flap-data.nia.dn42](https://flap-data.nia.dn42/), [flap42-data.strexp.net](https://flap42-data.strexp.net/)                                       | AS4242421331 | aggregated data of most instances |
-| <https://flaps.cowgl.tech>, <https://flaps.cowgl.dn42>                                                                                             | AS4242423999 |                                   |
+| <https://flaps.cowgl.de>, <https://flaps.cowgl.dn42>                                                                                             | AS4242423999 |                                   |
 | [flapalerted.nedifinita.com](https://flapalerted.nedifinita.com)                                                                                   | AS4242420454 |                                   |
 | <https://flap.sess.dn42/> <https://flap42.xhustudio.eu.org/>                                                                                       | AS4242422466 |                                   |
 | [flap-dn42.ruinet.work](https://flap-dn42.ruinet.work)                                                                                             | AS211575     |                                   |
