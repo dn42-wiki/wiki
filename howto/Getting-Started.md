@@ -6,7 +6,15 @@ You want to join dn42, but you don't know where to start. This guide gives gener
 - your router is able to establish network tunnels over the Internet (Wireguard, GRE, OpenVPN, IPSec, Tinc...). Beware, your network operator might filter this kind of traffic, e.g. in schools or universities.
 - you are generally knowledgeable with networking and routing (i.e. you've heard about BGP, IGP, forwarding, and you're willing to configure a BGP router such as FRR or Bird)
 
-> **AI policy:** LLMs and other automated tools may be used to help prepare registration requests. However, registration must be initiated and actively supervised by a real human individual who intends to participate in DN42.
+# AI/LLM Policy
+
+Registry requests must be submitted by a real human individual who intends to participate in dn42.
+
+Some users may wish to use LLMs and other automated tools as an aid to help prepare their registration but autonomous accounts, resource registrations or networks operated entirely by AI agents or bots are not allowed and agents are not permitted to register or provide consent on behalf of human operators.
+
+Human maintainers remain responsible and accountable for their network at all times.
+
+AI/LLMs or other autonomous agents are required to follow the [llms.txt](/llms.txt) instructions.
 
 # Formalities
 
