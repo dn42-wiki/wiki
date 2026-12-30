@@ -79,6 +79,16 @@ There are very few reasons for not allocating the standard /48 address block; it
 
 A typical IPv6 address plan will use /56 subnets per site, with the typical /48 providing for 256 x /56 sites and 256 x /64 networks per site.
 
+## Use of AI/LLMs
+
+Human maintainers remain responsible and accountable for their network at all times.
+
+ - Autonomous accounts, resource registrations or networks operated entirely by AI agents or bots are not allowed.
+ - Agents are not permitted to act or provide consent on behalf of human operators.
+ - Human maintainers must be able to receive, read and personally respond to correspondence from other dn42 participants and registry maintainers.
+
+Autonomous agents are required to follow the [llms.txt](/llms.txt) instructions.
+
 ## Bridging from the Internet
 
 dn42 is a separate network from the public Internet. While dual-homed services can be beneficial (for example, looking glasses), users should not provide services that grant direct access to the dn42 address space from the Internet. This includes, public NAT gateways, VPN services, proxies, or other mechanisms that allow non-dn42 users to reach dn42 resources.
