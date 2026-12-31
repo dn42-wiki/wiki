@@ -369,6 +369,7 @@ See also the [burble.dn42 website](https://dn42.burble.com/services/shell/) for 
 | <https://hat.dn42/>            | HatsNet (AS4242422080) website                    |
 | <https://blog.hat.dn42/>       | Hat's Land (personal blog)                        |
 | <https://as4242420104.dn42/>   | Nicolas Network website (clearnet mirror)         |
+| <https://2000robots.dn42/>     | 2000robots' personal website (clearnet mirror)    |
 
 ## Pastebins
 
