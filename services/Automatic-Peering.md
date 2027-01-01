@@ -31,6 +31,7 @@ AS4242422189 | [iEdon Networks](https://iedon.net) | Clearnet → <https://iedon
 AS4242422213 | [AFNOOI](https://doot.uk.to) | <https://peer.115411.xyz> |
 AS4242422227 | [PUDUNET](https://pudunet.net) | <https://pudunet.net> |
 AS4242422244 | [ICEZ-DN42](https://sgp.dn42.icez.net/) | <https://sgp.dn42.icez.net/> |
+AS4242422248 | [GGRnet](https://gabrielggr.us.to/DN42.html) | Clearnet → <https://dn42.gabrielggr.us.to> <br> DN42 → <https://dn42.gabrielggr.dn42/> |
 AS4242422279 | [Moohr](https://mhr.hk/posts/dn42-peering) | <https://dn42.moohric.com/> | 
 AS4242422717 | [JK-Network](https://net.whojk.com) | <https://net.whojk.com> |
 AS4242423035 | [LARE-DN42](https://dn42.lare.cc) | <https://dn42.lare.cc/autopeer> |
