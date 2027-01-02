@@ -31,6 +31,7 @@ Please sort by AS number.
 | 4242421331 | dn42: <https://lg.nia.dn42> |
 | 4242421411 | ext: <https://lg.famfo.xyz> <br> dn42: <https://lg.catgirls.dn42> |
 | 4242421525 | ext: <https://lg.alemal.se> <br> dn42: <https://lg.alemal.dn42> |
+| 4242421710 | dn42: <https://lg.2000robots.dn42> |
 | 4242421722 | ext: <https://lg42.tchekda.fr> |
 | 4242421755 | ext: <https://lg.sidingsmedia.com> <br> Interactive ping, traceroute, BGP routes, communities, AS path, RPKI state. IPv4 & IPv6 support. |
 | 4242421955 | dn42: <http://lg.nop.dn42> <br> dn42: telnet test.nop.dn42 <br> ext: <http://embed.ftelnet.ca/?Hostname=websock.freertr.org&Port=80&AutoConnect=true&ConnectionType=telnet&Emulation=ansi-bbs&VirtualKeyboard=auto> <br> ext: <http://sandbox.freertr.org>  |
